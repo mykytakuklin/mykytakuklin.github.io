@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-19",
+    "timestamp": "2026-12-19 09:01 UTC",
+    "passed": 43,
+    "failed": 0,
+    "duration": 27,
+    "report": "reports/2026-12-19T09-01-38/report.html"
+  },
+  {
     "date": "2026-12-18",
     "timestamp": "2026-12-18 09:01 UTC",
     "passed": 43,
@@ -30,13 +38,5 @@
     "failed": 0,
     "duration": 24,
     "report": "reports/2026-12-15T09-01-33/report.html"
-  },
-  {
-    "date": "2026-12-14",
-    "timestamp": "2026-12-14 09:01 UTC",
-    "passed": 43,
-    "failed": 0,
-    "duration": 26,
-    "report": "reports/2026-12-14T09-01-41/report.html"
   }
 ]
